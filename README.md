@@ -63,7 +63,7 @@ Rendering toggles require reloading the plugin. Live Preview remains experimenta
 
 ## Development
 
-Run `npm ci`, `npm run lint`, `npm run typecheck`, `npm test`, `npm run build` and `npm run community:check`. CodeMirror is supplied by Obsidian and kept external to the bundle. No runtime network request, external helper or package installation is required.
+Run `npm ci` and `./scripts/check.sh`, the single local check: it covers the build, `npm test`, `npm run lint`, `npm run typecheck` and `npm run community:check` (see [CONTRIBUTING.md](CONTRIBUTING.md)). CodeMirror is supplied by Obsidian and kept external to the bundle. No runtime network request, external helper or package installation is required.
 
 ## License
 
